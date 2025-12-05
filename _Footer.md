@@ -1,0 +1,1 @@
+If you want to support the development of this project, please [consider donating](https://ko-fi.com/charadex).

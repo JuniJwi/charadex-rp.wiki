@@ -1,30 +1,30 @@
 # I. Introduction
 
-You will only really need to edit the `config.js` file and the `charadex.css` file. If you would like to edit it further, you will need some knowledge of CSS, HTML, and JS (if you want to get really fancy). I have some more in-depth explanations on these topics in the [v1.5.0 Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Site-Set-Up) documentation, but I won't be continuing this trend since I am a very bad teacher ✌️
+You will only really need to edit the `config.js` file and the `charadex.css` file. If you would like to edit it further, you will need some knowledge of CSS, HTML, and JS (if you want to get really fancy). I have some more in-depth explanations on these topics in the [v1.5.0 Site Set-Up](https://github.com/JuniJwi/charadex-rp/wiki/v1.5.0-Site-Set-Up) documentation, but I won't be continuing this trend since I am a very bad teacher ✌️
 
 &nbsp;
 
 ## Navigation
 
-1. [Introduction](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#i-introduction)
-1. [Configuring the Site](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#ii-configuring-the-site)
-    - [Boilerplate](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#boilerplate)
-    - [Basic Config](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#basic-config)
-    - [Sort](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#sort)
-    - [Pagination](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#pagination)
-    - [Filters](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#filters)
-    - [Faux Folders](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#faux-folders)
-    - [Search](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#search)
-    - [Profile Prev Next Links](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#profile-prev-next-links)
-    - [Related Data](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#related-data)
-    - [Index](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#index)
-1. [Minor Pages](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up#iii-minor-pages)
+1. [Introduction](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#i-introduction)
+1. [Configuring the Site](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#ii-configuring-the-site)
+    - [Boilerplate](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#boilerplate)
+    - [Basic Config](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#basic-config)
+    - [Sort](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#sort)
+    - [Pagination](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#pagination)
+    - [Filters](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#filters)
+    - [Faux Folders](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#faux-folders)
+    - [Search](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#search)
+    - [Profile Prev Next Links](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#profile-prev-next-links)
+    - [Related Data](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#related-data)
+    - [Index](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#index)
+1. [Minor Pages](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#iii-minor-pages)
 
 &nbsp;
 
 # II. Configuring the Site
 
-By now, you should've already configured the baseline information that your dex needs to run. If you haven't, please return to the [Getting Started](https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started) documentation.  
+By now, you should've already configured the baseline information that your dex needs to run. If you haven't, please return to the [Getting Started](https://github.com/JuniJwi/charadex-rp/wiki/Getting-Started) documentation.  
 
 From here I'll be explaining what the basic page configuration options are and what the do. All configs for all site pages are the same, save for the `index` config.
 

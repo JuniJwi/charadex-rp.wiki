@@ -1,30 +1,17 @@
 ---
 
-## 💾 Charadex 
+## 📖 Charadex: RP
 
-- 🏠 **[Home](https://github.com/charadex-team/charadex-v1.0/wiki/Home)**
-- 🗨️ **[FAQ](https://github.com/charadex-team/charadex-v1.0/wiki/FAQ)**
-- 🪵 **[Change Log](https://github.com/charadex-team/charadex-v1.0/wiki/Changelog)**
-- 🎯 **[Google Sheet Tips](https://github.com/charadex-team/charadex-v1.0/wiki/Google-Sheet-Tips)**
+- 🏠 **[Home](https://github.com/JuniJwi/charadex-rp/wiki/Home)**
+- 🗨️ **[FAQ](https://github.com/JuniJwi/charadex-rp/wiki/FAQ)**
 
 
 ## 🔧 Setting Up
 
-- ⚙️ **[Getting Started](https://github.com/charadex-team/charadex-v1.0/wiki/Getting-Started)**
-- 💽 **[Hosting](https://github.com/charadex-team/charadex-v1.0/wiki/Hosting)**
-- 📋 **[Sheet Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/Sheet-Set-Up)**
-- 💻 **[Site Set-Up](https://github.com/charadex-team/charadex-v1.0/wiki/Site-Set-Up)**
-
-
-## 🪴 Beta Versions
-
-- 📂 **[v1.5.6](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.6-Home)**
-- 📂 **[v1.6.0](https://github.com/charadex-team/charadex-v1.0/wiki/v1.6.0-Home)**
-
-
-## 🦕 Old Versions
-
-- 📂 **[v1.5.0](https://github.com/charadex-team/charadex-v1.0/wiki/v1.5.0-Getting-Started)**
-- 📂 **[v1.4.0](https://github.com/charadex-team/charadex-v1.0/wiki/v1.4.0-Getting-Started)**
+- ⚙️ **[Getting Started](https://github.com/JuniJwi/charadex-rp/wiki/Getting-Started)**
+- 🗃️ **[Version Control](https://github.com/JuniJwi/charadex-rp/wiki/Version-Control)**
+- 💽 **[Hosting](https://github.com/JuniJwi/charadex-rp/wiki/Hosting)**
+- 📋 **[Sheet Set-Up](https://github.com/JuniJwi/charadex-rp/wiki/Sheet-Set-Up)**
+- 💻 **[Site Set-Up](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up)**
 
 ---

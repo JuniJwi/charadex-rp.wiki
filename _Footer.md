@@ -1,1 +1,1 @@
-If you want to support the development of this project, please [consider donating](https://ko-fi.com/charadex).
+If you want to support the development of this project, please consider donating to [Charadex](https://ko-fi.com/charadex) or [Junijwi](https://ko-fi.com/junijwi).

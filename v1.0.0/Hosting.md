@@ -1,8 +1,12 @@
 # I. Local Hosting
 
-Despite this being made with absolute beginners in mind, it's best practice to set-up a local environment to make and test changes to the site before deploying to the published site. Unfortunately, **I can only provide instructions for Windows users**. If anyone would like to add information for Mac users or simply explain it better, I'm all for it.
+Despite this being made with absolute beginners in mind, it's best practice to set-up a local environment to make and test changes to the site before deploying to the published site.
 
-&nbsp;
+A "local environment" is the environment local to your computer. Nobody else can see what's on your local environment (in most cases). If you make a change there, it does not appear on the URL version that other people access. It allows you to tweak to your heart's content, and to iterate quickly.
+
+You may also see this referred to as "local staging".
+
+As opposed to a local environment, there is a "production environment" which is the version of the website that is on the server. This is the version accessed with the URL that others can see. It usually takes a few minutes to update the production environment, which makes it less-than-ideal for iteration and tweaks.
 
 ## Quick and Easy Method
 
@@ -14,8 +18,6 @@ If you're using **Visual Studio Code**, you can skip the Windows Set-Up and try 
 1. In the top navigation bar, go to **File > Open Folder** and open the charadex folder.
 
 To open a file in the server, there might be an option in the bottom right or you may have to right-click a file and choose something like 'Open Preview'. Best to look at the extension's instructions first. 
-
-&nbsp;
 
 ## Down and Dirty Method
 
@@ -33,22 +35,14 @@ This will create a folder in your (C:) Drive named `inetpub`.
 1. Move the `charadex` folder into the `wwwroot` folder
 1. Open your preferred browser and paste `http://localhost/charadex`
 
-Now your site should be up and ready to go. 
-
-&nbsp;
+Now your site should be up and ready to go. Note that nobody else can see this-- only you can.
 
 ## Editing Charadex
-From here, you can edit the files in your preferred text editor, save them, and then reload their page to update how it looks in browser. I suggest using either [Notepad++](https://notepad-plus-plus.org/) or [Visual Studio Code](https://code.visualstudio.com/).
-
-&nbsp;
+From here, you can edit the files in your preferred text editor, save them, and then reload their page to update how it looks in browser. I suggest using [Visual Studio Code](https://code.visualstudio.com/)... though you can struggle through [Notepad++](https://notepad-plus-plus.org/) if you like.
 
 ## Updating on Github
 
-Go to your repository and select the `Add file` option and select `Upload Files`. Then drag and drop all the files in there and commit.
-
-&nbsp;
-
-&nbsp;
+Once you've finished local testing, you can commit your changes and upload them to Github. See [Version Control](https://github.com/JuniJwi/charadex-rp/wiki/Version-Control) for a more detailed explanation.
 
 # II. Choosing a Public Host
 
@@ -56,18 +50,14 @@ I'll only be explaining how to host on [Github](https://github.com/) and [Netlif
 
 **Neocities is no longer a viable free option for anyone who made an account after mid-2023.** They've updated their CORS policy to block any 3rd party sites from being imported, so you can no longer import via google sheets.
 
-And remember, **you will need a Github repository**! If you haven't created one, please go back to the [Getting Started](https://github.com/charadex-team/charadex-v1.0/wiki/Latest-Getting-Started) page and follow those steps.
-
-&nbsp;
-
-&nbsp;
+And remember, **you will need a Github repository**! If you haven't created one, please go back to the [Getting Started](https://github.com/JuniJwi/charadex-rp/wiki/Latest-Getting-Started) page and follow those steps.
 
 # III. Github
 
 You can host on Github for free, but your repository **must be public**! If you'd like it to be private, it'll be about $4 a month. 
 
 > [!CAUTION]
-> **If you are using the _beta version_ of the build** you should _not_ use this method unless the repository is **_private_**. All beta versions are for personal use only. 
+> **If you are using the _beta version_ of a Charadex build** you should _not_ use this method unless the repository is **_private_**. All beta versions are for personal use only. 
 
 Also keep in mind that Github's changes to your site are not instaneous - it takes a bit for it update the site.
 
@@ -86,10 +76,6 @@ Also keep in mind that Github's changes to your site are not instaneous - it tak
 1. Once it's ready, you can click the link to the deployment and find the link to your website under 'Latest Deployments'.
 
 You should be good to go from there!
-
-&nbsp;
-
-&nbsp;
 
 # IV. Netlify
 
@@ -111,10 +97,6 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 
 1. <details><summary>:framed_picture: Go to the <b>Deploys</b> menu to get the link to your site</summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/f1fc926720ede9fbba46ce00e6ac3706a2fdbbb9/wiki_assets/hosting/netlify_tut_04.png"></details>
 
-&nbsp;
-
-&nbsp;
-
 # V. Other viable options
 
 - [Neocities](https://neocities.org/) is still viable if you pay for the pro version. It's much faster to update and edit from there as it's made to be user friendly.
@@ -122,4 +104,6 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 - [DigitalOcean](https://www.digitalocean.com/) - apparently has a free tier.
 - [AWS](https://aws.amazon.com/) - apparently has a free tier.
 
-If you know of any other sites, particularly user friendly ones, please let me know in the [discord server](https://discord.gg/3ghSjBug6a)!
+---
+
+Figured out your host and got your site set up live? (Set Up your Sheet)[https://github.com/JuniJwi/charadex-rp/wiki/Sheet-Set-Up] next.

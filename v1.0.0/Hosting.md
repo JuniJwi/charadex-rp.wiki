@@ -106,4 +106,4 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 
 ---
 
-Figured out your host and got your site set up live? (Set Up your Sheet)[https://github.com/JuniJwi/charadex-rp/wiki/Sheet-Set-Up] next.
+Figured out your host and got your site set up live? [Set Up your Sheet](https://github.com/JuniJwi/charadex-rp/wiki/Sheet-Set-Up) next.

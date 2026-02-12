@@ -1,7 +1,9 @@
 # I. Version Control
 
-> [!TIP]
-> This article briefly explains what **Version Control** is. If you already know about version control, you can move on to [Hosting](https://github.com/JuniJwi/charadex-rp/wiki/Hosting).
+> [!IMPORTANT]
+> This article briefly explains what **Version Control** is.
+> 
+> If you already know about version control, you can move on to [Hosting](https://github.com/JuniJwi/charadex-rp/wiki/Hosting).
 
 Version control is a safety measure used for large, lengthy projects (especially coding projects with multiple collaborators).
 
@@ -81,10 +83,11 @@ Repeat this step as many times as you need.
 
 # Merge Your Changes
 
-Only needed if you are working on a branch!
+Only needed if you are working from a branch!
 
 1. Create a `pull request`. You can do this through Github Desktop or github in the browser.
   - It will ask you to merge *from* a branch *to* a branch. Select `main` as the branch you're merging into.
+  - While you can merge without a pull request, a PR is recommended because it lets you preview changes.
 1. Github will compare for any conflicts. Wait for it to finish.
   1. If there are conflicts, resolve them! You can...
     1. Delete code that shouldn't be there
@@ -106,7 +109,7 @@ Code text continues down here.
 ```
 Note that the incoming change is not always the one you want to keep. Sometimes, you may even want to keep both sections of code.
 
-> [TIP]
+> [!TIP]
 > Visual Studio Code will automatically format github merge conflicts with a UI that allows you to select the option to choose one, the other, or both changes with just a click!
 
 Resolving conflicts becomes easier with practice.

@@ -7,7 +7,7 @@
   1. Name it in a way that reflects your new RP Group. If you're using github pages, the URL will include your github username and the project name by default.
 
 > [!NOTE]  
-> Note that if you're using github pages to host your site, your repo must be public. If you want to keep your repository (and its contents) private, you'll need to create a new repo using Templates instead. This may make it difficult to pull in future updates, however it will hide your repo from others viewing the fork list from the Charadex: RP directory.
+> If you're using github pages to host your site, your repo must be public. If you want to keep your repository (and its contents) private, you'll need to create a new repo using Templates instead. This may make it difficult to pull in future updates, however it will hide your repo from others viewing the fork list from the Charadex: RP directory.
 
 # II. Getting Ready to Host
 

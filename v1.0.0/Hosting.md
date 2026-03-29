@@ -2,7 +2,7 @@
 
 Despite this being made with absolute beginners in mind, it's best practice to set-up a local environment to make and test changes to the site before deploying to the published site.
 
-A "local environment" is the environment local to your computer. Nobody else can see what's on your local environment (in most cases). If you make a change there, it does not appear on the URL version that other people access. It allows you to tweak to your heart's content, and to iterate quickly.
+A "local environment" is restricted to your computer. Nobody else can see what's on your local environment (in most cases). If you make a change there, it does not appear on the URL version that other people access. It allows you to tweak to your heart's content, and to iterate quickly.
 
 You may also see this referred to as "local staging".
 
@@ -10,7 +10,10 @@ As opposed to a local environment, there is a "production environment" which is 
 
 ## Quick and Easy Method
 
-If you're using **Visual Studio Code**, you can skip the Windows Set-Up and try using one of these extensions: [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server), or [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server).
+If you're using **Visual Studio Code**, you can skip the Windows Set-Up and try using one of these extensions: 
+- [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+- [Preview on Web Server](https://marketplace.visualstudio.com/items?itemName=yuichinukiyama.vscode-preview-server)
+- [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server).
 
 1. Download and install [Visual Studio Code](https://code.visualstudio.com/)
 1. Open the **Extensions** tab on the left-hand side of the window (icon looks like stacked boxes)
@@ -38,26 +41,20 @@ This will create a folder in your (C:) Drive named `inetpub`.
 Now your site should be up and ready to go. Note that nobody else can see this-- only you can.
 
 ## Editing Charadex
-From here, you can edit the files in your preferred text editor, save them, and then reload their page to update how it looks in browser. I suggest using [Visual Studio Code](https://code.visualstudio.com/)... though you can struggle through [Notepad++](https://notepad-plus-plus.org/) if you like.
+From here, you can edit the files in your preferred text editor, save them, and then reload the preview to update how it looks in browser. I suggest using [Visual Studio Code](https://code.visualstudio.com/)... though you can struggle through [Notepad++](https://notepad-plus-plus.org/) if you like.
 
 ## Updating on Github
-
 Once you've finished local testing, you can commit your changes and upload them to Github. See [Version Control](https://github.com/JuniJwi/charadex-rp/wiki/Version-Control) for a more detailed explanation.
 
 # II. Choosing a Public Host
-
-I'll only be explaining how to host on [Github](https://github.com/) and [Netlify](https://www.netlify.com/) for now.
+It is easiest to host on [Github](https://github.com/) and [Netlify](https://www.netlify.com/) for now.
 
 **Neocities is no longer a viable free option for anyone who made an account after mid-2023.** They've updated their CORS policy to block any 3rd party sites from being imported, so you can no longer import via google sheets.
 
 And remember, **you will need a Github repository**! If you haven't created one, please go back to the [Getting Started](https://github.com/JuniJwi/charadex-rp/wiki/Latest-Getting-Started) page and follow those steps.
 
-# III. Github
-
-You can host on Github for free, but your repository **must be public**! If you'd like it to be private, it'll be about $4 a month. 
-
-> [!CAUTION]
-> **If you are using the _beta version_ of a Charadex build** you should _not_ use this method unless the repository is **_private_**. All beta versions are for personal use only. 
+## Github
+You can host through Github Pages for free, but your repository **must be public**! If you'd like it to be private, it'll be about $4 a month.
 
 Also keep in mind that Github's changes to your site are not instaneous - it takes a bit for it update the site.
 
@@ -77,9 +74,8 @@ Also keep in mind that Github's changes to your site are not instaneous - it tak
 
 You should be good to go from there!
 
-# IV. Netlify
-
-This tutorial will be based off of [Avistella's forum post on Toyhou.se](https://toyhou.se/~forums/14421.help-questions/483533.netlify-charadex-tutorial-solved?page=0#post-7480675). Huge thanks to them for helping others out with hosting while I was away <3 
+## Netlify
+This tutorial will be based off of [Avistella's forum post on Toyhou.se](https://toyhou.se/~forums/14421.help-questions/483533.netlify-charadex-tutorial-solved?page=0#post-7480675). Huge thanks to them for taking the time to write this tutorial.
 
 First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getting to know you screen and deployment screen.
 
@@ -97,9 +93,8 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 
 1. <details><summary>:framed_picture: Go to the <b>Deploys</b> menu to get the link to your site</summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/f1fc926720ede9fbba46ce00e6ac3706a2fdbbb9/wiki_assets/hosting/netlify_tut_04.png"></details>
 
-# V. Other viable options
-
-- [Neocities](https://neocities.org/) is still viable if you pay for the pro version. It's much faster to update and edit from there as it's made to be user friendly.
+## Other viable options
+- [Neocities](https://neocities.org/) is still viable if you have an older account or pay for the pro version. It's much faster to update and edit from there, as it's made to be user friendly.
 - [Nekoweb](https://nekoweb.org/) is similar to Neocities and promises a non-strict CORS Policy for free.
 - [DigitalOcean](https://www.digitalocean.com/) - apparently has a free tier.
 - [AWS](https://aws.amazon.com/) - apparently has a free tier.

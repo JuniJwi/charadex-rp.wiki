@@ -13,5 +13,6 @@
 - 💽 **[Hosting](https://github.com/JuniJwi/charadex-rp/wiki/Hosting)**
 - 📋 **[Sheet Set-Up](https://github.com/JuniJwi/charadex-rp/wiki/Sheet-Set-Up)**
 - 💻 **[Site Set-Up](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up)**
+- 💽 **[Patching](https://github.com/JuniJwi/charadex-rp/wiki/Patching)**
 
 ---

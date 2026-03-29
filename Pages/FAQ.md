@@ -1,4 +1,4 @@
-> [!INFO]
+> [!IMPORTANT]
 > Unfortunately, I'm not offering 1 on 1 troubleshooting at this time.
 > 
 > If there's an issue, please submit an [issue](https://github.com/JuniJwi/charadex-rp/issues) using the issue template.

@@ -1,12 +1,12 @@
 # I. Initial Set-Up
 
 1. If you haven't already, **create a GitHub account**. You'll need this to save and host your code.
-1. Copy the [Google Sheet Template](https://docs.google.com/spreadsheets/d/1VHPmKI2mkyQCg2HPe4zXzK8YmhvGRcIrXf0qXoiwRUo/). ([Direct download link.](https://docs.google.com/spreadsheets/d/1VHPmKI2mkyQCg2HPe4zXzK8YmhvGRcIrXf0qXoiwRUo/copy))  
+1. Copy the [Google Sheet Template](https://docs.google.com/spreadsheets/d/1VHPmKI2mkyQCg2HPe4zXzK8YmhvGRcIrXf0qXoiwRUo/). ([Direct copy link.](https://docs.google.com/spreadsheets/d/1VHPmKI2mkyQCg2HPe4zXzK8YmhvGRcIrXf0qXoiwRUo/copy))  
 1. **Share** the entire sheet via link. Make sure it is **View Only** — do not allow anyone to edit.  
 1. Fork a copy of **Charadex: RP**. This will allow you to pull in future updates from the original project. 
   1. Name it in a way that reflects your new RP Group. If you're using github pages, the URL will include your github username and the project name by default.
 
-> [!NOTE]  
+> [!WARNING]  
 > If you're using github pages to host your site, your repo must be public. If you want to keep your repository (and its contents) private, you'll need to create a new repo using Templates instead. This may make it difficult to pull in future updates, however it will hide your repo from others viewing the fork list from the Charadex: RP directory.
 
 # II. Getting Ready to Host

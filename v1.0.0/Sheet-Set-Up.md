@@ -1,20 +1,9 @@
 # I. Introduction
-This will be a cleaner version of the [v1.5.0 Documentation](https://github.com/JuniJwi/charadex-rp/wiki/v1.5.0-Sheet-Set-Up). Nothing has changed about the sheet. If you were using v1.4.0 of the sheet and want to transfer over to v1.5.0, I suggest using the wiki linked, or wait for v1.5.6.
 
-&nbsp;
+Google sheets act as the database of your site. While Charadex: RP's sheet is based off of the Charadex v1.5.0 Charadex sheet, it has been adjusted and the two versions are not compatible out of the box.
 
 > [!CAUTION]  
-> **DO NOT SAVE ANY PERSONAL DATA SUCH AS EMAILS TO THIS SHEET!!!** This sheet is **PUBLIC**, even **HIDDEN ENTRIES** can be found. I can not stress how much you shouldn't save ANY PERSONAL DATA.
-
-&nbsp;
-
-## Navigation
-
-1. [Introduction](https://github.com/JuniJwi/charadex-rp/wiki/Sheet-Set-Up#i-introduction)
-1. [Manipulating Data](https://github.com/JuniJwi/charadex-rp/wiki/Sheet-Set-Up#ii-manipulating-data)
-1. [Sheet Pages](https://github.com/JuniJwi/charadex-rp/wiki/Sheet-Set-Up#iii-sheet-pages)
-
-&nbsp;
+> **DO NOT SAVE ANY PERSONAL DATA SUCH AS EMAILS TO THIS SHEET!!!** This sheet is **PUBLIC**, even **HIDDEN ENTRIES** can be found. Avoid saving and exposing emails, passwords, real names, or any other private, identifying information.
 
 # II. Manipulating Data
 

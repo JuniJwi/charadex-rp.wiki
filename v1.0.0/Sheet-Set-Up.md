@@ -121,6 +121,9 @@ the final result.
 | **Content** | :x: | Text | Lore entry |
 | **Tags** | :x: | Text | Should be seperated by a comma - this is what the search will filter through on site |
 
+## Options
+This sheet has options for the rest, and you can add or edit them to change the contents of various dropdown columns in tables.
+
 ---
 
 If you're all ready to go, you can dive deeper into customization. Feel free to continue onto the [Site Set-Up](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up).

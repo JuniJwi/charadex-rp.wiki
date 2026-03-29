@@ -7,163 +7,120 @@ Google sheets act as the database of your site. While Charadex: RP's sheet is ba
 
 # II. Manipulating Data
 
-Some familiarity with Google Sheets is required for editing purposes. You can view all Google Sheet Tips & Tricks I have [here](https://github.com/JuniJwi/charadex-rp/wiki/Google-Sheet-Tips). This list isn't exhaustive, there's a lot more you can do and if you would like me to add anything, let me know in the [discord](https://discord.gg/3ghSjBug6a).
-
-&nbsp;
+Some familiarity with Google Sheets is required for editing purposes. You can view all Google Sheet Tips & Tricks Cheeriko wrote [here](https://github.com/charadex-team/charadex-v1.0/wiki/Google-Sheet-Tips). This list isn't exhaustive, there's a lot more you can do!
 
 # III. Sheet Pages
 
 These are all the sheet pages and what they can do. You don't _have_ to keep them the way they are, but if you change or add anything, you will need to update the site as well.
 
-&nbsp;
-
-## Options
-
-> [!WARNING]
-> Please refrain from rearranging any of the options as it may cause the sheet to malfunction, especially in the Species section.
-
-| Option | Description                                                |
-| --------- | ---------------------------------------------------------- |
-| **Prefix for Sub ID** | The global Sub ID prefix - species specific can be changed under the `Prefixes` option |
-| **Number System** | How you'd like the Sub ID's to be numbered |
-| **MYO Placeholder** | The global MYO image for easy copy/pasting |
-| **Design Types** | What type of designs you'll be hosting |
-| **Statuses** | The statuses of design |
-| **Rarity** | Rarities for all things - designs, traits, items, etc. |
-| **Species** | List of species |
-| **Prefixes** | The species prefixes - make sure they're in line with the correct species from the `Species` option as these are what's used to automatically fill the `Prefix` section of the `Masterlist` sheet |
-| **MYO Placeholder** | The species MYO images - for easy copy/paste |
-| **Item Types** | Types of items - used for categorizing them in user inventories |
-| **Trait Types** | Types of traits |
-| **Etc...** | I've left empty spaces in case you'd like to create your own dropdowns |
-
-&nbsp;
-
-## Masterlist
+## Characters
 
 | Column | Removable | Type | Description                                                |
 | ---------: | :-----: | ----- | ---------------------------------------------------------- |
-| **ID** | :x: | Automatically Filled | Row ID |
+| **App** | :heavy_check_mark: | URL or 'x' | A link to a [character sheet](https://docs.google.com/spreadsheets/d/1yYCI972zbizZfoa16u_dY7ZieIdzjFnJ67UumjF890g/edit?usp=sharing) from which to import data |
+| **Date Added** | :x: | Date | Date that the character was added |
+| **Hide** | :x: | Checkbox |  Show/Hide on the site |
+| **Player** | :x: | Player Name | Links them to players |
+| **Name** | :x: | Character Name | Unique ID for this character, as well as their name |
+| **Alias** | :heavy_check_mark: | Character Alias | Character nickname |
+| **Status** | :heavy_check_mark: | Character Status | Such as Active, Dead, etc |
+| **Role** | :heavy_check_mark: | Role | PC, NPC ,etc |
+| **Age** | :heavy_check_mark: | Number | Self explanatory |
+| **Gender** | :heavy_check_mark: | Text | Self explanatory |
+| **Pronouns** | :heavy_check_mark: | Selection | Self explanatory |
+| **Sexuality** | :heavy_check_mark: | Text | Self explanatory |
+| **Birthday** | :heavy_check_mark: | Date | Self explanatory |
+| **Height** | :heavy_check_mark: | Height | Accepts 0'0" or 00mm format |
+| **Ref Thumbnail** | :heavy_check_mark: | URL | Link to thumbnail image |
+| **Ref Link** | :heavy_check_mark: | URL or # | Link to full reference, can be image or gallery |
+| **Playlist Link** | :heavy_check_mark: | URL or # | Link to a playlist |
+| **Category** | :heavy_check_mark: | Selection | Categories you can assign |
+| **Subcategory** | :heavy_check_mark: | Selection | Subcategories you can assign |
+| **Good Traits** | :heavy_check_mark: | Text | Self explanatory |
+| **Neutral Traits** | :heavy_check_mark: | Text | Self explanatory |
+| **Bad Traits** | :heavy_check_mark: | Text | Self explanatory |
+| **Personality** | :heavy_check_mark: | Text | Self explanatory |
+| **Lore** | :heavy_check_mark: | Text | Self explanatory |
+| **Relationships** | :heavy_check_mark: | Concatenated Relationships | Requires a specific format of fields joined with `;;;` |
+
+## Character Log
+Give items or currency to characters that will appear in the character inventory. The log will automatically add/subtract and total up
+the final result.
+
+| Column | Removable | Type | Description                                                |
+| ---------: | :-----: | ----- | ---------------------------------------------------------- |
+| **Name** | :x: | Character Name | Self explanatory | 
 | **Hide** | :x: | Checkbox | Option to hide from website display |
-| **Prefix** | :heavy_check_mark: | Automatically Filled |  Prefix for species |
-| **Sub ID** | :heavy_check_mark: | Automatically Filled | A secondary ID for aesthetic purposes |
-| **Image URL** | :x: | URL | It's looking for a Google Drive image link - though you can use any link |
-| **Image** | :x: | Automatically Filled | This will change any Google Drive links into [img-l.ink](https://img-l.ink/) links so they'll show up properly on the site - otherwise it'll use the link from Image URL instead |
-| **Preview** | :heavy_check_mark: | Automatically Filled | Shows you a preview of the image - only to make editing easer |
-| **Species** | :heavy_check_mark: | Dropdown | Self explanatory |
-| **Design Type** | :heavy_check_mark: | Dropdown | Self explanatory |
-| **Owner** | :heavy_check_mark: | Username | Self explanatory |
-| **Artist** | :heavy_check_mark: | Username | Self explanatory |
-| **Designer** | :heavy_check_mark: | Username | Self explanatory |
-| **Value** | :heavy_check_mark: | Number | How much the design is worth |
-| **Status** | :heavy_check_mark: | Dropdown | Self explanatory |
-| **Rarity** | :heavy_check_mark: | Dropdown | Self explanatory |
-| **Traits** | :heavy_check_mark: | Text | List of traits, you can use `Alt` + `Enter` to make a new line |
-| **Notes** | :heavy_check_mark: | Text | Any notes, you can use `Alt` + `Enter` to make a new line |
+| **Timestamp** | :x: | Date | When the action took place |
+| **Mod** | :x: | Username | Name of the mod who made the entry |
+| **Item...** | :x: | Item Name | Make sure they're titled the same as the items in the `Items` sheet - or else they won't show up properly on the site. |
+| **Quantity** | :x: | Number | How many items to give. Make this negative to take them away |
+| **Reason** | :x: | Text | Why the item was given |
 
-&nbsp;
-
-## Inventory
+## Players
 
 | Column | Removable | Type | Description                                                |
 | ---------: | :-----: | ----- | ---------------------------------------------------------- |
 | **Username** | :x: | Username | Self explanatory | 
+| **Cooldown** | :heavy_check_mark: | Check Symbol | Some groups implement a cooldown on character creation | 
 | **Hide** | :x: | Checkbox | Option to hide from website display |
-| **Item...** | :heavy_minus_sign: | Number | You will have to add more items to the first row. Make sure they're titled the same as the items in the `Items` sheet - or else they won't show up properly on the site. |
+| **Role** | :heavy_check_mark: | Select | Player role |
+| **Pronouns** | :heavy_check_mark: | Select | Player role |
+| **Profile Link** | :heavy_check_mark: | URL | Link to player's social/links/page |
+| **Description** | :heavy_check_mark: | Text | Player profile |
 
-&nbsp;
-
-## Masterlist & Inventory Logs
-
-> [!IMPORTANT]
-> These are completely optional to use but I felt it would be a good addition for keeping up with transactions.
-> If you don't plan on using them, you can safely delete the sheets and remove the 'Transaction Log' sections from the HTML.
+## Inventory Log
+Give items or currency to players that will appear in the player inventory. The log will automatically add/subtract and total up
+the final result.
 
 | Column | Removable | Type | Description                                                |
 | ---------: | :-----: | ----- | ---------------------------------------------------------- |
-| **ID/Username** | :x: | Text | For the masterlist, if you wish to use the Design ID instead, you can change the title of **ID** column to **Design** and change this line in the JS file `getLog(logArray, singleCard);` to `getLog(logArray, singleCard, "design");` | 
+| **Name** | :x: | Player Name | Self explanatory | 
 | **Hide** | :x: | Checkbox | Option to hide from website display |
-| **Timestamp** | :heavy_check_mark: | Date | Double click cell to select date or use CTRL + : to insert date |
-| **Mod Username** | :heavy_check_mark: | Dropdown | Will create a dropdown of names based on your staff list - but you can add any username |
-| **Reason** | :heavy_check_mark: | Text | Reason for log |
-
-&nbsp;
+| **Timestamp** | :x: | Date | When the action took place |
+| **Mod** | :x: | Username | Name of the mod who made the entry |
+| **Item...** | :x: | Item Name | Make sure they're titled the same as the items in the `Items` sheet - or else they won't show up properly on the site. |
+| **Quantity** | :x: | Number | How many items to give. Make this negative to take them away |
+| **Reason** | :x: | Text | Why the item was given |
 
 ## Items
 
 | Column | Removable | Type | Description                                                |
 | ---------: | :-----: | ----- | ---------------------------------------------------------- |
-| **ID** | :x: | Automatically Filled | Row ID |
 | **Item** | :x: | Text | Name of the item |
 | **Hide** | :x: | Checkbox | Option to hide from website display |
-| **Image URL** | :x: | URL | It's looking for a Google Drive image link - though you can use any link |
-| **Image** | :x: | Automatically Filled | This will change any Google Drive links into [img-l.ink](https://img-l.ink/) links so they'll show up properly on the site - otherwise it'll use the link from Image URL instead |
-| **Preview** | :heavy_check_mark: | Automatically Filled | Shows you a preview of the image - only to make editing easer |
+| **Sort** | :x: | Number | Sort items on the site. Goes alphabetically after this |
+| **Image** | :x: | URL | Image URL | URL to item icon |
 | **Type** | :x: | Dropdown | Self explanatory |
-| **Rarity** | :heavy_check_mark: | Dropdown | Self explanatory |
-| **Price** | :heavy_check_mark: | Number | How much item costs |
+| **Value** | :heavy_check_mark: | Number | How much item costs |
 | **Description** | :heavy_check_mark: | Text | Any notes, you can use `Alt` + `Enter` to make a new line |
-
-&nbsp;
-
-## Traits
-
-| Column | Removable | Type | Description                                                |
-| ---------: | :-----: | ----- | ---------------------------------------------------------- |
-| **ID** | :x: | Automatically Filled | Row ID |
-| **Trait** | :x: | Text | Name of trait |
-| **Hide** | :x: | Checkbox | Option to hide from website display |
-| **Image URL** | :x: | URL | It's looking for a Google Drive image link - though you can use any link |
-| **Image** | :x: | Automatically Filled | This will change any Google Drive links into [img-l.ink](https://img-l.ink/) links so they'll show up properly on the site - otherwise it'll use the link from Image URL instead |
-| **Preview** | :heavy_check_mark: | Automatically Filled | Shows you a preview of the image - only to make editing easer |
-| **Type** | :heavy_check_mark: | Dropdown | Self explanatory |
-| **Rarity** | :heavy_check_mark: | Dropdown | Self explanatory |
-| **Price** | :heavy_check_mark: | Number | How much trait costs |
-| **Description** | :heavy_check_mark: | Text | Any notes, you can use `Alt` + `Enter` to make a new line |
-
-&nbsp;
 
 ## Prompts
 
 | Column | Removable | Type | Description                                                |
 | ---------: | :-----: | ----- | ---------------------------------------------------------- |
-| **ID** | :x: | Automatically Filled | Row ID |
+| **ID** | :x: | Automatically Filled | Row ID, controls sort and URL |
 | **Title** | :x: | Text | Title of prompt or event |
 | **Hide** | :x: | Checkbox | Option to hide from website display |
-| **Image URL** | :x: | URL | It's looking for a Google Drive image link - though you can use any link |
-| **Image** | :x: | Automatically Filled | This will change any Google Drive links into [img-l.ink](https://img-l.ink/) links so they'll show up properly on the site - otherwise it'll use the link from Image URL instead |
-| **Preview** | :heavy_check_mark: | Automatically Filled | Shows you a preview of the image - only to make editing easer |
+| **Image** | :x: | URL | Image URL | URL to item icon |
 | **Link** | :x: | URL | Link to turn in the prompt entry |
+| **Category** | :x: | Select | If the prompt is associated with a type of character |
 | **Start Date** | :heavy_check_mark: | Date | Starting date |
 | **End Date** | :x: | Date | Ending date - the will be sorted by this date |
+| **Summary** | :heavy_check_mark: | Text | Shortened description |
 | **Description** | :heavy_check_mark: | Text | Any notes, you can use `Alt` + `Enter` to make a new line |
 
-&nbsp;
-
-## FAQ
+## Lore
 
 | Column | Removable | Type | Description                                                |
 | ---------: | :-----: | ----- | ---------------------------------------------------------- |
-| **ID** | :x: | Automatically Filled | Row ID |
+| **ID** | :x: | Automatically Filled | Row ID, controls sort and URL |
 | **Hide** | :x: | Checkbox | Option to hide from website display |
-| **Question** | :x: | Text | Someone's question, you can use `Alt` + `Enter` to make a new line |
-| **Answer** | :x: | Text | Your answer, you can use `Alt` + `Enter` to make a new line |
+| **Title** | :x: | Text | Name of entry |
+| **Summary** | :heavy_check_mark: | Text | Shortened description |
+| **Content** | :x: | Text | Lore entry |
 | **Tags** | :x: | Text | Should be seperated by a comma - this is what the search will filter through on site |
 
-&nbsp;
-
-## Mods
-
-| Column | Removable | Type | Description                                                |
-| ---------: | :-----: | ----- | ---------------------------------------------------------- |
-| **Username** | :x: | Text | Username of mod |
-| **Hide** | :x: | Checkbox | Option to hide from website display |
-| **Avatar** | :x: | URL | It's looking for a Google Drive image link - though you can use any link |
-| **Image** | :x: | Automatically Filled | This will change any Google Drive links into [img-l.ink](https://img-l.ink/) links so they'll show up properly on the site - otherwise it'll use the link from Image URL instead |
-| **Link** | :x: | URL | Link to your mod's Toyhou.se or other social media |
-| **Job Title** | :heavy_check_mark: | Text | What their job is in the group |
-| **Information** | :heavy_check_mark: | Text | Any notes, you can use `Alt` + `Enter` to make a new line |
-
-&nbsp;
+---
 
 If you're all ready to go, you can dive deeper into customization. Feel free to continue onto the [Site Set-Up](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up).

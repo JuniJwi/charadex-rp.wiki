@@ -41,12 +41,15 @@ This will create a folder in your (C:) Drive named `inetpub`.
 Now your site should be up and ready to go. Note that nobody else can see this-- only you can.
 
 ## Editing Charadex
+
 From here, you can edit the files in your preferred text editor, save them, and then reload the preview to update how it looks in browser. I suggest using [Visual Studio Code](https://code.visualstudio.com/)... though you can struggle through [Notepad++](https://notepad-plus-plus.org/) if you like.
 
 ## Updating on Github
+
 Once you've finished local testing, you can commit your changes and upload them to Github. See [Version Control](https://github.com/JuniJwi/charadex-rp/wiki/Version-Control) for a more detailed explanation.
 
 # II. Choosing a Public Host
+
 It is easiest to host on [Github](https://github.com/) and [Netlify](https://www.netlify.com/) for now.
 
 **Neocities is no longer a viable free option for anyone who made an account after mid-2023.** They've updated their CORS policy to block any 3rd party sites from being imported, so you can no longer import via google sheets.
@@ -54,6 +57,7 @@ It is easiest to host on [Github](https://github.com/) and [Netlify](https://www
 And remember, **you will need a Github repository**! If you haven't created one, please go back to the [Getting Started](https://github.com/JuniJwi/charadex-rp/wiki/Latest-Getting-Started) page and follow those steps.
 
 ## Github
+
 You can host through Github Pages for free, but your repository **must be public**! If you'd like it to be private, it'll be about $4 a month.
 
 Also keep in mind that Github's changes to your site are not instaneous - it takes a bit for it update the site.
@@ -75,6 +79,7 @@ Also keep in mind that Github's changes to your site are not instaneous - it tak
 You should be good to go from there!
 
 ## Netlify
+
 This tutorial will be based off of [Avistella's forum post on Toyhou.se](https://toyhou.se/~forums/14421.help-questions/483533.netlify-charadex-tutorial-solved?page=0#post-7480675). Huge thanks to them for taking the time to write this tutorial.
 
 First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getting to know you screen and deployment screen.
@@ -94,6 +99,7 @@ First, you'll need a [Netlify account](https://app.netlify.com/). Skip the getti
 1. <details><summary>:framed_picture: Go to the <b>Deploys</b> menu to get the link to your site</summary><img src="https://github.com/charadex-team/charadex-v1.0/blob/f1fc926720ede9fbba46ce00e6ac3706a2fdbbb9/wiki_assets/hosting/netlify_tut_04.png"></details>
 
 ## Other viable options
+
 - [Neocities](https://neocities.org/) is still viable if you have an older account or pay for the pro version. It's much faster to update and edit from there, as it's made to be user friendly.
 - [Nekoweb](https://nekoweb.org/) is similar to Neocities and promises a non-strict CORS Policy for free.
 - [DigitalOcean](https://www.digitalocean.com/) - apparently has a free tier.

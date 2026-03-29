@@ -7,6 +7,7 @@ Both were designed to help people organize and manage data for small roleplay ga
 It is a great starting point for anyone who wants to organize data and host on a website without having any intimate knowledge of databases, HTML, CSS, or JS (though knowledge of all of these things would help immensely with deep customization and custom features).
 
 ## What's in the Box?
+
 **Easy Data Management**
   > You can log designs, items, player inventories, and other data in Google Sheets. Your moderating team will not need to know how to code the site.
 

@@ -44,6 +44,7 @@ Find the assets folder to update the following:
 - `favicon.png`: The little icon next to your site name in browser tabs
 
 ## Other Files
+
 Check these files and update any important links and information.
 - `index.html`
 - `includes/header.html`

@@ -1,26 +1,8 @@
+This page has not yet been updated...!
+
 # I. Introduction
 
-You will only really need to edit the `config.js` file and the `charadex.css` file. If you would like to edit it further, you will need some knowledge of CSS, HTML, and JS (if you want to get really fancy). I have some more in-depth explanations on these topics in the [v1.5.0 Site Set-Up](https://github.com/JuniJwi/charadex-rp/wiki/v1.5.0-Site-Set-Up) documentation, but I won't be continuing this trend since I am a very bad teacher ✌️
-
-&nbsp;
-
-## Navigation
-
-1. [Introduction](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#i-introduction)
-1. [Configuring the Site](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#ii-configuring-the-site)
-    - [Boilerplate](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#boilerplate)
-    - [Basic Config](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#basic-config)
-    - [Sort](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#sort)
-    - [Pagination](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#pagination)
-    - [Filters](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#filters)
-    - [Faux Folders](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#faux-folders)
-    - [Search](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#search)
-    - [Profile Prev Next Links](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#profile-prev-next-links)
-    - [Related Data](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#related-data)
-    - [Index](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#index)
-1. [Minor Pages](https://github.com/JuniJwi/charadex-rp/wiki/Site-Set-Up#iii-minor-pages)
-
-&nbsp;
+You will only really need to edit the `config.js` file and the `charadex.css` file. If you would like to edit it further, you will need some knowledge of CSS, HTML, and JS (if you want to get really fancy).
 
 # II. Configuring the Site
 
@@ -28,12 +10,9 @@ By now, you should've already configured the baseline information that your dex 
 
 From here I'll be explaining what the basic page configuration options are and what the do. All configs for all site pages are the same, save for the `index` config.
 
-&nbsp;
-
 ## Boilerplate
 
-```
-
+``` javascript
 charadex.page.[NAME OF PAGE] = {
 
   sheetPage: '',
@@ -76,12 +55,7 @@ charadex.page.[NAME OF PAGE] = {
   },
 
 };
-
 ```
-
-&nbsp;
-
-
 
 ## Basic Config
 
@@ -195,6 +169,6 @@ These are just some extra pages I've set up for you. You're free to delete them 
 **404**
 > This is a basic page that can be customized as a 404 Error page for Github Pages. Feel free to make any necessary edits or adjustments.
 
-&nbsp;
+---
 
-From here you should be all set and good to go! Happy Charadex-ing! 🥂
+From here you should be all set and good to go! But if you for some reason are itching for more, check out [Patching](https://github.com/JuniJwi/charadex-rp/wiki/Patching).
